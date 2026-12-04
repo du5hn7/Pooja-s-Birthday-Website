@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <style>
+  @import url('https://fonts.googleapis.com/css2?family=Playwrite+FR+Trad:wght@100..400&display=swap');
+  </style>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#eee4d5"><title>For Pooja, with love ♡</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><div>a little something for <b>Pooja</b> </div><span>21</span></header>
+  <main id="book" aria-label="Pooja's birthday scrapbook">
+    <section class="screen active" data-name="THE BEGINNING" aria-label="Cover">
+      <div class="art cover-art" id="coverArt" role="button" tabindex="0" aria-label="Open the scrapbook by clicking the cover">
+        <img src="assets/page1.png" alt="Pooja birthday scrapbook cover">
+        <span class="cover-hint">a little world made just for you · tap anywhere to open ↗</span>
+      </div>
+    </section>
+    <section class="screen" data-name="A LITTLE LETTER" aria-label="Envelope">
+      <div class="art envelope-art" id="envelopeArt" role="button" tabindex="0" aria-label="Click the envelope to open your letter">
+        <img src="assets/page2.png" alt="Burgundy envelope on scrapbook paper">
+        <span class="envelope-hotspot" aria-hidden="true"></span>
+        <span class="envelope-hint">psst… tap the envelope ♡</span>
+      </div>
+    </section>
+    <section class="screen" data-name="FROM MY HEART" aria-label="Birthday letter">
+      <div class="art letter-art" id="letterPage" role="button" tabindex="0" aria-label="Tap the letter page to continue to our memories">
+        <img src="assets/page3.png" alt="A handwritten birthday letter for Pooja">
+        <span class="page-tap-hint">keep going, there's more ♡</span>
+      </div>
+    </section>
+    <section class="screen" data-name="YOU + ME" aria-label="Our memories">
+      <div class="art memories-art">
+        <img src="assets/page4.png" alt="You and me scrapbook memories collage">
+        <button class="memory-cover m1" aria-label="Reveal memory one"><span>01</span><b>little moments</b><small>tap to reveal ↗</small></button>
+        <button class="memory-cover m2" aria-label="Reveal memory two"><span>02</span><b>just us</b><small>tap to reveal ↗</small></button>
+        <button class="memory-cover m3" aria-label="Reveal memory three"><span>03</span><b>my favourite</b><small>tap to reveal ↗</small></button>
+        <button class="memory-cover m4" aria-label="Reveal memory four"><span>04</span><b>that day ♡</b><small>tap to reveal ↗</small></button>
+        <button class="memory-cover m5" aria-label="Reveal memory five"><span>05</span><b>our kind of chaos</b><small>tap to reveal ↗</small></button>
+        <button class="memory-cover m6" aria-label="Reveal memory six"><span>06</span><b>one for keeps</b><small>tap to reveal ↗</small></button>
+        <button class="memory-cover m7" aria-label="Reveal memory seven"><span>07</span><b>the good days</b><small>tap to reveal ↗</small></button>
+        <button class="memory-cover m8" aria-label="Reveal memory eight"><span>08</span><b>always you</b><small>tap to reveal ↗</small></button>
+      </div>
+    </section>
+    <section class="screen" data-name="A LITTLE SURPRISE" aria-label="Scratch to reveal">
+      <div class="art scratch-art">
+        <img src="assets/page5.png" alt="Pooja's lucky day scratch card">
+        <div class="reveal"><small>YOUR SURPRISE</small><b>Congratulations! You've won unlimited kisses, lifetime cuddles, and one extremely obsessed boyfriend. No expiry. No refunds.</b><small>And that's never changing. ♡</small></div>
+        <canvas id="scratch" aria-label="Scratch to reveal the surprise"></canvas>
+        <span class="scratch-hint">scratch here ↗</span>
+      </div>
+    </section>
+    <section class="screen" data-name="OUR SOUNDTRACK" aria-label="Songs that remind me of you">
+      <div class="art music-art">
+        <img src="assets/page6.png" alt="Songs that remind me of you scrapbook">
+        <button class="record-hotspot" id="recordToggle" aria-label="Play or pause the selected song"></button>
+        <button class="song-hotspot song1" data-song="khushiyan" aria-label="Play Khushiyan"></button>
+        <button class="song-hotspot song2" data-song="meri-zindagi-hai-tu" aria-label="Play Meri Zindagi Hai Tu"></button>
+        <button class="song-hotspot song3" data-song="tu-hi-hai" aria-label="Play Tu Hi Hai"></button>
+        <button class="song-hotspot song4" data-song="timro-pratiksa" aria-label="Play Timro Pratiksa"></button>
+        <button class="song-hotspot song5" data-song="zhol" aria-label="Play Zhol"></button>
+        <button class="song-hotspot song6" data-song="chahta-dil-tumko" aria-label="Play Chahta Dil Tumko"></button>
+        <audio id="musicPlayer" preload="none"></audio>
+      </div>
+    </section>
+    <section class="screen" data-name="MAKE A WISH" aria-label="Birthday cake">
+      <div class="art cake-art" id="cakeArt">
+        <img src="assets/page7.png" alt="Birthday cake scrapbook page">
+        <div class="flames" id="flames" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="blow-gust" id="blowGust" aria-hidden="true"></div>
+        <button class="blow-hotspot" id="blowButton" aria-label="Blow out the candles and celebrate"></button>
+        <div class="party-layer" id="partyLayer" aria-hidden="true"></div>
+        <div class="wish-message" id="wishMessage">HAPPY 21ST, POOJA. I LOVE YOU. ♡</div>
+      </div>
+    </section>
+  </main>
+  <nav aria-label="Scrapbook pages">
+    <button id="prev" aria-label="Previous page">←</button>
+    <div><small id="count">01 / 07</small><div class="bar"><i id="progress"></i></div><small id="caption">THE BEGINNING</small></div>
+    <button id="next" aria-label="Next page">→</button>
+  </nav>
+  <footer>MADE WITH TOO MUCH LOVE · FOR POOJA'S 21ST ♡</footer>
+  <script src="script.js"></script>
+</body></html>
